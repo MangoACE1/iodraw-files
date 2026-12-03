@@ -31,15 +31,15 @@
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-10" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="190" y="450" as="sourcePoint" />
-            <mxPoint x="295" y="449.62" as="targetPoint" />
+            <mxPoint x="190" y="570" as="sourcePoint" />
+            <mxPoint x="295" y="569.62" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-11" value="球的期望落点位置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="181" y="420" width="114" height="30" as="geometry" />
+          <mxGeometry x="181" y="540" width="114" height="30" as="geometry" />
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-12" value="3维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="208" y="450" width="60" height="30" as="geometry" />
+          <mxGeometry x="208" y="570" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
