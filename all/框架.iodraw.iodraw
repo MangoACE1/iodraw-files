@@ -35,6 +35,9 @@
             <mxPoint x="295" y="449.62" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="FDr96zS9o-86m6cK5tQo-11" value="球的期望落点位置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="330" y="570" width="114" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
