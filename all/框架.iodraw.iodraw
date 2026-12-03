@@ -103,9 +103,6 @@
         <mxCell id="FDr96zS9o-86m6cK5tQo-31" value="底层RL" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="305" y="670" width="150" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="FDr96zS9o-86m6cK5tQo-33" value="7维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="365" y="630" width="60" height="30" as="geometry" />
-        </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-35" value="CTPR" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="305" y="790" width="130" height="60" as="geometry" />
         </mxCell>
@@ -132,6 +129,9 @@
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-44" value="位置s_b&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="160" y="690" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="FDr96zS9o-86m6cK5tQo-45" value="6维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="195" y="720" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
