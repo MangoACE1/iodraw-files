@@ -90,11 +90,6 @@
         <mxCell id="FDr96zS9o-86m6cK5tQo-30" value="击球时间T（1维）、击球速度（3维）、&lt;div&gt;击球加速度或法向量（3维）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="251" y="554.5" width="250" height="75.5" as="geometry" />
         </mxCell>
-        <mxCell id="FDr96zS9o-86m6cK5tQo-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-31" target="FDr96zS9o-86m6cK5tQo-35">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="375.8461538461538" y="789.9999999999998" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-31" value="底层RL" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="305" y="680" width="150" height="80" as="geometry" />
         </mxCell>
@@ -103,6 +98,9 @@
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-35" value="CTPR" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="315" y="800" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="FDr96zS9o-86m6cK5tQo-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.565;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-31" target="FDr96zS9o-86m6cK5tQo-35">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
