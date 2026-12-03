@@ -54,7 +54,7 @@
           <mxGeometry x="500" y="465" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-16" value="无人机" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
-          <mxGeometry x="620" y="410" width="80" height="80" as="geometry" />
+          <mxGeometry x="600" y="330" width="80" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
