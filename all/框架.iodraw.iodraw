@@ -14,7 +14,7 @@
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-3">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="530" y="360" as="targetPoint" />
+            <mxPoint x="530" y="350" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-3" value="状态估计 State Estimation（EKF）&amp;nbsp;&lt;br&gt;输出: s_b, ṡ_b" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
@@ -67,13 +67,11 @@
             <mxPoint x="460" y="450" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="FDr96zS9o-86m6cK5tQo-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.967;entryY=0.007;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
+        <mxCell id="FDr96zS9o-86m6cK5tQo-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.967;entryY=0.007;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-16" target="FDr96zS9o-86m6cK5tQo-4">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="600" y="359.3" as="sourcePoint" />
-            <mxPoint x="449.72" y="390.00000000000006" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="600" y="349.3" />
-              <mxPoint x="450" y="349.3" />
+              <mxPoint x="600" y="350" />
+              <mxPoint x="450" y="350" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -84,7 +82,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-27" value="球与球拍相对位置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="455" y="370" width="60" height="30" as="geometry" />
+          <mxGeometry x="454" y="360" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-29" value="输出" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="365" y="510" width="60" height="30" as="geometry" />
