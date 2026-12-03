@@ -12,11 +12,6 @@
         <mxCell id="FDr96zS9o-86m6cK5tQo-1" value="来球观测（动捕）" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="300" y="140" width="140" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="FDr96zS9o-86m6cK5tQo-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-3" target="FDr96zS9o-86m6cK5tQo-4">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="375" y="370" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-3">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="469.6923076923076" y="370" as="targetPoint" />
@@ -29,7 +24,7 @@
           <mxGeometry x="295" y="400" width="160" height="100" as="geometry" />
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-7" value="位置s_b&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="340" y="350" width="130" height="20" as="geometry" />
+          <mxGeometry x="295" y="350" width="130" height="20" as="geometry" />
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-9" value="6维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="250" y="345" width="60" height="30" as="geometry" />
