@@ -23,13 +23,8 @@
         <mxCell id="FDr96zS9o-86m6cK5tQo-4" value="高层RL" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="295" y="400" width="160" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="FDr96zS9o-86m6cK5tQo-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-7">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="550" y="460" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="FDr96zS9o-86m6cK5tQo-7" value="位置s_b以及速度ṡ_b" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="480" y="470" width="60" height="30" as="geometry" />
+        <mxCell id="FDr96zS9o-86m6cK5tQo-7" value="位置s_b&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="470" width="130" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
