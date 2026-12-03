@@ -83,7 +83,7 @@
           <mxGeometry x="365" y="510" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-30" value="击球时间T、击球姿态（加速度或法向量3维）" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="554.5" width="195" height="95.5" as="geometry" />
+          <mxGeometry x="251" y="554.5" width="250" height="95.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
