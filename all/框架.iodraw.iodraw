@@ -48,7 +48,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-14" value="无人机位置、速度" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="470" y="390" width="80" height="30" as="geometry" />
+          <mxGeometry x="472" y="390" width="130" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
