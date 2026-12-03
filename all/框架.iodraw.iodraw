@@ -19,7 +19,7 @@
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-3">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="100" y="719.9999999999998" as="targetPoint" />
+            <mxPoint x="100" y="720" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="FDr96zS9o-86m6cK5tQo-3" value="状态估计 State Estimation（EKF）&amp;nbsp;&lt;br&gt;输出: s_b, ṡ_b" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
