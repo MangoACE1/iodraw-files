@@ -17,7 +17,7 @@
             <mxPoint x="530" y="350" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="FDr96zS9o-86m6cK5tQo-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-3">
+        <mxCell id="FDr96zS9o-86m6cK5tQo-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;shape=link;" edge="1" parent="1" source="FDr96zS9o-86m6cK5tQo-3">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="100" y="720" as="targetPoint" />
           </mxGeometry>
