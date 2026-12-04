@@ -237,7 +237,7 @@
             <mxPoint x="375.8461538461538" y="670" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-24" value="归一化的时间选择系数（1维）、击球速度（3维）、&lt;div&gt;击球位置（3维）、&lt;div&gt;击球加速度或法向量（3维）&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-24" value="时间选择系数（1维）（Tmin+a（T））、&lt;div&gt;击球速度（3维）、&lt;span style=&quot;background-color: initial;&quot;&gt;击球位置（3维）、&lt;/span&gt;&lt;div&gt;&lt;div&gt;击球加速度或法向量（3维）&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="251" y="554.5" width="250" height="75.5" as="geometry" />
         </mxCell>
         <mxCell id="ZpgtdareIpJc4StT02Jn-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-25">
