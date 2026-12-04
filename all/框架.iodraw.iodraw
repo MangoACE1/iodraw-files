@@ -144,6 +144,138 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-2" value="来球观测（动捕）" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="140" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-5" value="状态估计 State Estimation（EKF）&amp;nbsp;&lt;br&gt;输出: s_b, ṡ_b" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="240" width="190" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375.0769230769231" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-7" value="高层RL" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="295" y="400" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-8" value="位置s_b&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="295" y="350" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-9" value="6维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="345" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-10" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="190" y="420" as="sourcePoint" />
+            <mxPoint x="295" y="419.62" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-11" value="球的期望落点位置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="181" y="390" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-12" value="3维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="208" y="420" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-13" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="460" as="sourcePoint" />
+            <mxPoint x="455" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-14" value="无人机位置（相对起点）、速度、姿态四元数" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="472" y="420" width="148" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-15" value="10维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="500" y="465" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-16" value="无人机" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="600" y="330" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-17" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="AAUH6HoEO3ZSOdigTX-o-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="720" as="sourcePoint" />
+            <mxPoint x="460" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.967;entryY=0.007;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-16" target="AAUH6HoEO3ZSOdigTX-o-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="350" />
+              <mxPoint x="450" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-19" value="3维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="400" y="360" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.207;entryY=-0.008;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-5" target="AAUH6HoEO3ZSOdigTX-o-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-21" value="球与球拍相对位置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="454" y="360" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-22" value="输出" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="510" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-24">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375.8461538461538" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-24" value="击球剩余时间T（1维）、击球速度（3维）、&lt;div&gt;击球加速度或法向量（3维）&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="251" y="554.5" width="250" height="75.5" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-25" value="底层RL" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="670" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-26" value="7维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="365" y="630" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-27" value="CTPR" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="305" y="790" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.565;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-25" target="AAUH6HoEO3ZSOdigTX-o-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-29" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="720" as="sourcePoint" />
+            <mxPoint x="460" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-30" value="无人机位置、速度、角速度、姿态四元数" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="680" width="148" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-31" value="13维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="514" y="720" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-32" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.021;entryY=0.643;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AAUH6HoEO3ZSOdigTX-o-25">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="100" y="720" as="sourcePoint" />
+            <mxPoint x="390" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-33" value="位置s_b&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="160" y="690" width="130" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-34" value="6维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="195" y="720" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
