@@ -471,8 +471,14 @@
         <mxCell id="6rsT6E8YdhoWNhZFDX-x-41" value="1维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="425" y="924" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="6rsT6E8YdhoWNhZFDX-x-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="6rsT6E8YdhoWNhZFDX-x-43" target="6rsT6E8YdhoWNhZFDX-x-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="6rsT6E8YdhoWNhZFDX-x-43" value="通过上面四个动作计算击球位置、击球姿态、击球速度、保留击球时间" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="251" y="675" width="257" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="GSflSJ_fVUYgIDaY-_1t-1" value="（其中击球位置改为球拍中心与目标位置误差 ）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="640" width="140" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
