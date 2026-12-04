@@ -197,7 +197,7 @@
             <mxPoint x="455" y="460" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-14" value="无人机位置（相对起点）、速度、姿态四元数" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-14" value="无人机位置、速度、六维姿态、角速度" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="472" y="420" width="148" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-15" value="10维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
