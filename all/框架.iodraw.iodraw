@@ -277,7 +277,7 @@
           <mxGeometry x="195" y="720" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="nMFH05RWXM7SZu5urIJ8-1" value="（其中击球位置改为球拍中心与目标位置误差&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="240" y="640" width="140" height="30" as="geometry" />
+          <mxGeometry x="230" y="640" width="140" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
