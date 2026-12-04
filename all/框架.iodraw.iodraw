@@ -302,6 +302,9 @@
         <mxCell id="ZpgtdareIpJc4StT02Jn-7" value="无人机离地高度" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="500" y="800" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="ZpgtdareIpJc4StT02Jn-8" value="1维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="425" y="770" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
