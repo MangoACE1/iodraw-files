@@ -226,8 +226,8 @@
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.207;entryY=-0.008;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="AAUH6HoEO3ZSOdigTX-o-5" target="AAUH6HoEO3ZSOdigTX-o-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-21" value="球与球拍相对位置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="454" y="360" width="60" height="30" as="geometry" />
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-21" value="球与无人机相对位置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="454" y="360" width="66" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-22" value="输出" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="365" y="510" width="60" height="30" as="geometry" />
