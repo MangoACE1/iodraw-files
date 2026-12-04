@@ -261,7 +261,7 @@
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-30" value="无人机六维姿态、角速度、球拍有与目标位置误差、当前球拍中心速度" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="470" y="680" width="148" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-31" value="13维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-31" value="15维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="514" y="720" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-32" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.021;entryY=0.643;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="AAUH6HoEO3ZSOdigTX-o-25">
