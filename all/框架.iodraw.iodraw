@@ -176,8 +176,8 @@
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-8" value="&lt;br&gt;&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="295" y="350" width="130" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-9" value="6维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="280" y="345" width="60" height="30" as="geometry" />
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-9" value="3维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="350" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-10" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
