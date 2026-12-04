@@ -490,7 +490,10 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="GSflSJ_fVUYgIDaY-_1t-4" value="&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;td&gt;&lt;p&gt;&lt;span&gt;客观上还剩多少可击球时间&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="120" y="439" width="87" height="66" as="geometry" />
+          <mxGeometry x="191" y="465" width="87" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="GSflSJ_fVUYgIDaY-_1t-5" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="382" y="363" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
