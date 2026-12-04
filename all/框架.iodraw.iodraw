@@ -478,7 +478,10 @@
           <mxGeometry x="251" y="675" width="257" height="75" as="geometry" />
         </mxCell>
         <mxCell id="GSflSJ_fVUYgIDaY-_1t-1" value="（其中击球位置改为球拍中心与目标位置误差 ）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="230" y="640" width="140" height="30" as="geometry" />
+          <mxGeometry x="240" y="769" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="GSflSJ_fVUYgIDaY-_1t-2" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="382" y="702" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
