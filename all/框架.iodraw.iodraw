@@ -258,7 +258,7 @@
             <mxPoint x="460" y="720" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-30" value="无人机位置、速度、角速度、姿态四元数" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-30" value="无人机六维姿态、角速度、球拍有与目标位置误差、当前球拍中心速度" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="470" y="680" width="148" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-31" value="13维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
@@ -277,7 +277,7 @@
           <mxGeometry x="195" y="720" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="nMFH05RWXM7SZu5urIJ8-1" value="（其中击球位置改为球拍中心与目标位置误差&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="100" y="805" width="140" height="30" as="geometry" />
+          <mxGeometry x="240" y="640" width="140" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
