@@ -243,7 +243,7 @@
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-25" value="底层RL" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="305" y="670" width="150" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-26" value="7维（球拍中心与目标位置误差 &lt;span data-math-display=&quot;false&quot; data-math-source=&quot;c_h-c&quot;&gt;\(c_h-c\)&lt;/span&gt;）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-26" value="7维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="350" y="630" width="235" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-27" value="CTPR" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
