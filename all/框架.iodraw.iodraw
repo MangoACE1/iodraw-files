@@ -244,7 +244,7 @@
           <mxGeometry x="305" y="670" width="150" height="80" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-26" value="7维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="350" y="630" width="235" height="30" as="geometry" />
+          <mxGeometry x="350" y="630" width="80" height="30" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-27" value="CTPR" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="305" y="790" width="130" height="60" as="geometry" />
@@ -275,6 +275,9 @@
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-34" value="6维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="195" y="720" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nMFH05RWXM7SZu5urIJ8-1" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="805" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
