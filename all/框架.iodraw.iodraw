@@ -270,7 +270,7 @@
             <mxPoint x="390" y="460" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="AAUH6HoEO3ZSOdigTX-o-33" value="位置s_b&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="AAUH6HoEO3ZSOdigTX-o-33" value="小球相对球拍位置、&lt;br&gt;小球相对球拍速度" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="160" y="690" width="130" height="20" as="geometry" />
         </mxCell>
         <mxCell id="AAUH6HoEO3ZSOdigTX-o-34" value="6维" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
