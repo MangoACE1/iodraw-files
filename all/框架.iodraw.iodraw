@@ -509,8 +509,8 @@
         </mxCell>
         <mxCell id="8j1iFVeMUAzxJIHQNWms-1" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="418" y="459" as="sourcePoint" />
-            <mxPoint x="468" y="409" as="targetPoint" />
+            <mxPoint x="539" y="527" as="sourcePoint" />
+            <mxPoint x="456" y="497" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>
