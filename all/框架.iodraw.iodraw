@@ -526,6 +526,9 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="8j1iFVeMUAzxJIHQNWms-7" value="预测不确定度（EKF 协方差的迹）" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="139" y="540" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="8j1iFVeMUAzxJIHQNWms-8" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="413" y="588" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
