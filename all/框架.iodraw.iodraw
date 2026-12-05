@@ -636,7 +636,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="arch-26" value="ŝ_b(T), ṡ_b⁻（每步更新）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;" parent="1" source="arch-4" target="arch-11" edge="1">
-          <mxGeometry x="0.0529" y="26" relative="1" as="geometry">
+          <mxGeometry x="-0.0865" y="49" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="870" y="220" />
               <mxPoint x="870" y="300" />
@@ -704,38 +704,38 @@
     </mxGraphModel>
   </diagram>
   <diagram name="推荐框架-训练流程" id="FYz4Lmsd-D1eHxADvEWU">
-    <mxGraphModel dx="1000" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1300" math="0" shadow="0">
+    <mxGraphModel dx="863" dy="1133" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="train-1" value="&lt;b&gt;分阶段训练流程&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontSize=16;align=center;" vertex="1" parent="1">
-          <mxGeometry x="300" y="0" width="400" height="30" as="geometry" />
+        <mxCell id="train-1" value="&lt;b&gt;分阶段训练流程&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontSize=16;align=center;" parent="1" vertex="1">
+          <mxGeometry x="300" width="400" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="train-2" value="&lt;b&gt;阶段 1：低层预训练（无需球）&lt;/b&gt;&lt;br&gt;随机来球 → 求解器 → 目标分布 g&lt;br&gt;课程：(d, T_rem) 由易到难，终端容差 σ 逐步收紧&lt;br&gt;域随机化 + 非对称 Actor-Critic" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+        <mxCell id="train-2" value="&lt;b&gt;阶段 1：低层预训练（无需球）&lt;/b&gt;&lt;br&gt;随机来球 → 求解器 → 目标分布 g&lt;br&gt;课程：(d, T_rem) 由易到难，终端容差 σ 逐步收紧&lt;br&gt;域随机化 + 非对称 Actor-Critic" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
           <mxGeometry x="80" y="50" width="360" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="train-3" value="&lt;b&gt;阶段 2：高层训练（冻结 π_L）&lt;/b&gt;&lt;br&gt;真实来球 + 完整碰撞模型（阻力、β、切向摩擦）&lt;br&gt;奖励：击中 + 分级落点 − 不可行惩罚 − 决策变化惩罚" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+        <mxCell id="train-3" value="&lt;b&gt;阶段 2：高层训练（冻结 π_L）&lt;/b&gt;&lt;br&gt;真实来球 + 完整碰撞模型（阻力、β、切向摩擦）&lt;br&gt;奖励：击中 + 分级落点 − 不可行惩罚 − 决策变化惩罚" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
           <mxGeometry x="80" y="190" width="360" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="train-4" value="&lt;b&gt;阶段 3：联合微调（可选）&lt;/b&gt;&lt;br&gt;π_L 小学习率；π_H 引入 V_L(s,g)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+        <mxCell id="train-4" value="&lt;b&gt;阶段 3：联合微调（可选）&lt;/b&gt;&lt;br&gt;π_L 小学习率；π_H 引入 V_L(s,g)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="1" vertex="1">
           <mxGeometry x="80" y="330" width="360" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="train-5" value="&lt;b&gt;阶段 4：Sim2Real&lt;/b&gt;&lt;br&gt;辨识推力映射 / β / 延迟 → 实机零样本部署&lt;br&gt;可选：少量实机数据做残差修正" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
+        <mxCell id="train-5" value="&lt;b&gt;阶段 4：Sim2Real&lt;/b&gt;&lt;br&gt;辨识推力映射 / β / 延迟 → 实机零样本部署&lt;br&gt;可选：少量实机数据做残差修正" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#f5f5f5;strokeColor=#666666;" parent="1" vertex="1">
           <mxGeometry x="80" y="450" width="360" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="train-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;" edge="1" parent="1" source="train-2" target="train-3">
+        <mxCell id="train-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;" parent="1" source="train-2" target="train-3" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="train-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;" edge="1" parent="1" source="train-3" target="train-4">
+        <mxCell id="train-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;" parent="1" source="train-3" target="train-4" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="train-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;" edge="1" parent="1" source="train-4" target="train-5">
+        <mxCell id="train-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;endArrow=classic;" parent="1" source="train-4" target="train-5" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="train-9" value="&lt;b&gt;评测网格&lt;/b&gt;&lt;br&gt;d ∈ [0, 4] m（步长 0.5）&lt;br&gt;T_rem ∈ [0.4, 1.6] s（步长 0.1）&lt;br&gt;每格 ≥ 200 次&lt;br&gt;输出：击球成功率 / 落点≤0.5 m / ≤1 m 热力图&lt;br&gt;叠加理论可达边界 d ≈ ½·a_max·T_rem²" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+        <mxCell id="train-9" value="&lt;b&gt;评测网格&lt;/b&gt;&lt;br&gt;d ∈ [0, 4] m（步长 0.5）&lt;br&gt;T_rem ∈ [0.4, 1.6] s（步长 0.1）&lt;br&gt;每格 ≥ 200 次&lt;br&gt;输出：击球成功率 / 落点≤0.5 m / ≤1 m 热力图&lt;br&gt;叠加理论可达边界 d ≈ ½·a_max·T_rem²" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
           <mxGeometry x="500" y="50" width="330" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="train-10" value="&lt;b&gt;对比与消融&lt;/b&gt;&lt;br&gt;① Bat Planner（主基线）&lt;br&gt;② 扁平端到端 RL&lt;br&gt;③ 自由动作高层（方案二式）&lt;br&gt;④ 解析 / CEM 高层 + 同一 π_L&lt;br&gt;⑤ 求解器不重算（固定目标）&lt;br&gt;⑥ 低层加 / 不加球相对量&lt;br&gt;⑦ 噪声 / 延迟扰动" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+        <mxCell id="train-10" value="&lt;b&gt;对比与消融&lt;/b&gt;&lt;br&gt;① Bat Planner（主基线）&lt;br&gt;② 扁平端到端 RL&lt;br&gt;③ 自由动作高层（方案二式）&lt;br&gt;④ 解析 / CEM 高层 + 同一 π_L&lt;br&gt;⑤ 求解器不重算（固定目标）&lt;br&gt;⑥ 低层加 / 不加球相对量&lt;br&gt;⑦ 噪声 / 延迟扰动" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
           <mxGeometry x="500" y="220" width="330" height="170" as="geometry" />
         </mxCell>
       </root>
