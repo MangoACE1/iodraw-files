@@ -351,7 +351,7 @@
             <mxPoint x="375.0769230769231" y="550" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="6rsT6E8YdhoWNhZFDX-x-7" value="高层RL" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+        <mxCell id="6rsT6E8YdhoWNhZFDX-x-7" value="高层" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="295" y="400" width="160" height="100" as="geometry" />
         </mxCell>
         <mxCell id="6rsT6E8YdhoWNhZFDX-x-8" value="&lt;br&gt;&lt;div&gt;速度ṡ_b&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
